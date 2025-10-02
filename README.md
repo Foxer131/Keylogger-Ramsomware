@@ -4,7 +4,7 @@
 
 ## Sobre o Projeto
 
-Este repositório contém exemplos práticos de um Keylogger e um Ransomware desenvolvidos em Python. O objetivo principal é o estudo e a compreensão de como essas ferramentas funcionam, a fim de aprimorar o conhecimento em segurança da informação e cibersegurança.
+Este repositório contém exemplos práticos de um Keylogger e um Ransomware desenvolvidos em Python. O objetivo principal é o estudo e a compreensão de como essas ferramentas funcionam, a fim de aprimorar o conhecimento em cibersegurança.
 
 ## Ferramentas
 
@@ -12,7 +12,7 @@ Este repositório contém exemplos práticos de um Keylogger e um Ransomware des
 
 O `keylogger.py` é um script que captura e registra as teclas pressionadas no teclado em um arquivo de log.
 
-#### Como funciona?
+#### Explicação
 
 O script utiliza a biblioteca `pynput` para monitorar os eventos do teclado. Todas as teclas pressionadas são salvas no arquivo `log.txt`. Teclas especiais como `Shift`, `Ctrl` e `Alt` são ignoradas para manter o log limpo.
 
@@ -26,13 +26,13 @@ O script utiliza a biblioteca `pynput` para monitorar os eventos do teclado. Tod
     ```bash
     python keylogger.py
     ```
-3.  Para parar a execução, feche o terminal ou interrompa o processo (Ctrl+C). As teclas digitadas durante a execução estarão salvas em `log.txt`.
+3.  Para parar a execução, feche o terminal. As teclas digitadas durante a execução estarão salvas em `log.txt`.
 
 ### Ransomware
 
 O `ransom.py` é um script que criptografa arquivos em um diretório específico, e o `undo.py` os descriptografa.
 
-#### Como funciona?
+#### Explicação
 
   - **`ransom.py`**:
 
@@ -47,10 +47,9 @@ O `ransom.py` é um script que criptografa arquivos em um diretório específico
     2.  Busca todos os arquivos criptografados.
     3.  Descriptografa cada arquivo, restaurando seu conteúdo original.
 
-#### Como usar em um ambiente controlado
+#### Como usar
 
-**É crucial que você execute estes scripts apenas em um diretório de teste, com arquivos de amostra que não sejam importantes.**
-
+**Apenas use esse script em arquivos de teste**
 1.  **Instale a dependência:**
     ```bash
     pip install cryptography
@@ -68,5 +67,6 @@ O `ransom.py` é um script que criptografa arquivos em um diretório específico
     python undo.py
     ```
       * Este script usará a `chave.key` para restaurar os arquivos em `testFiles` ao seu estado original.
-
+**Nota de execução:** Não mude o caminho do arquivo `chave.key` no SO sem alterar nos scripts
 **Nota de segurança:** Nunca perca o arquivo `chave.key`, pois sem ele será impossível recuperar os arquivos criptografados.
+**Nota de uso de IA:** Esse README foi feito, em parte, utilizando a IA Gemini
