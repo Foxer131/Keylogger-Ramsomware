@@ -66,7 +66,7 @@ O `ransom.py` é um script que criptografa arquivos em um diretório específico
     ```bash
     python undo.py
     ```
-      * Este script usará a `chave.key` para restaurar os arquivos em `testFiles` ao seu estado original.
-**Nota de execução:** Não mude o caminho do arquivo `chave.key` no SO sem alterar nos scripts
-**Nota de segurança:** Nunca perca o arquivo `chave.key`, pois sem ele será impossível recuperar os arquivos criptografados.
-**Nota de uso de IA:** Esse README foi feito, em parte, utilizando a IA Gemini
+Este script usará a `chave.key` para restaurar os arquivos em `testFiles` ao seu estado original.
+ * **Nota de execução:** Não mude o caminho do arquivo `chave.key` no SO sem alterar nos scripts
+ * **Nota de segurança:** Nunca perca o arquivo `chave.key`, pois sem ele será impossível recuperar os arquivos criptografados.
+ * **Nota de uso de IA:** Esse README foi feito, em parte, utilizando a IA Gemini
